@@ -1,7 +1,4 @@
 #include<stdio.h>
-#include<stdlib.h>
-#include<string.h>
 void main(){
-    int b , c;
-    printf("%d" , b^c);
+    printf("Hello World");
 }
